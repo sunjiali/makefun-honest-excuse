@@ -1,4 +1,4 @@
-"""The honest excuse for missing a deadline."""
+"""The honest excuse for missing a deadline, honest, slightly too honest."""
 
 import os
 from pathlib import Path
